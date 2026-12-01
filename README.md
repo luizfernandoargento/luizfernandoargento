@@ -1,16 +1,18 @@
-## Hi there 👋
+🚀 Analista e Desenvolvedor Profissional
 
-<!--
-**luizfernandoargento/luizfernandoargento** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="left">
+<img src="https://img.shields.io/badge/PRO-DEVELOPER-8A2BE2?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/FULL_STACK-DEVELOPER-00C853?style=for-the-badge" />
+<img src="https://img.shields.io/badge/BACKEND-NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+</p>
 
-Here are some ideas to get you started:
+💻 Conjunto de Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+<img src="https://img.shields.io/badge/React-Developer-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/Next.js-Developer-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-Specialist-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Node.js-Backend-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/VTEX-Developer-F71963?style=for-the-badge&logo=vtex&logoColor=white" />
+<img src="https://img.shields.io/badge/Sass-Styling-CC6699?style=for-the-badge&logo=sass&logoColor=white" />
+</p>
